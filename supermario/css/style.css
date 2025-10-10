@@ -36,7 +36,7 @@ main {
     position: absolute;
     bottom: 53px;
     z-index: 999;
-    animation-name: marioRunning;
+    animation-name: marioRunning , moving;
     animation-duration: 0.5s;
     animation-iteration-count: infinite;
 }
@@ -64,4 +64,20 @@ main {
         background-image: url('../sprites/lopende.png');
     }
 
+}
+
+@keyframe{
+    0%{
+        left: 0;
+        bottom: 53px;
+
+    }
+    20%{
+        left:407px
+        bottom: 53px
+
+    }
+    40%{
+        
+    }
 }
