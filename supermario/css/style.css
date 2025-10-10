@@ -29,22 +29,26 @@ main {
     /* Hva: Definerer stil og animasjoner for Super Mario figuren. */
     /* Hvordan: Setter størrelse, posisjon og bakgrunnsbilde, samt flere animasjoner for å kontrollere hans bevegelse. */
     /* Hvorfor: Gir Mario sin visuelle stil og definerer hvordan han beveger seg og reagerer på ulike hendelser i spillet. */
+    background-image: url('../sprites/staa.png');
     background-size: cover;
     height: 50px;
     width: 50px;
     position: absolute;
     bottom: 53px;
+    z-index: 999;
 }
 
 #gompa {
     /* Hva: Definerer stil og animasjoner for Gompa fienden. */
     /* Hvordan: Angir størrelse, posisjon, og knytter den til animasjonene for bevegelse og bevegelse av bildesekvenser. */
     /* Hvorfor: Gir Gompa en visuell stil og bevegelsesanimasjon for å gjøre den mer interaktiv i spillet. */
+    background-image: url('../sprites/sopp.png');
     background-size: contain;
     height: 50px;
     width: 50px;
     position: absolute;
     bottom: 53px;
     right: 0;
+    z-index: 999;
 
 }
