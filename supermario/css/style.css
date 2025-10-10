@@ -78,6 +78,17 @@ main {
 
     }
     40%{
+        left: 407px;
+        bottom: 118px;
+
+    }
+    50%{
+        left: 507px;
+        bottom: 53px;
+    }
+    60%{
         
+        left: 814px;
+        bottom: 53px;
     }
 }
