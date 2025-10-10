@@ -36,6 +36,9 @@ main {
     position: absolute;
     bottom: 53px;
     z-index: 999;
+    animation-name: marioRunning;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite;
 }
 
 #gompa {
@@ -50,5 +53,15 @@ main {
     bottom: 53px;
     right: 0;
     z-index: 999;
+
+}
+
+@keyframes marioRUnning{
+    from{ 
+        background-image: url('../sprites/staa.png');
+    }
+    to {
+        background-image: url('../sprites/lopende.png');
+    }
 
 }
